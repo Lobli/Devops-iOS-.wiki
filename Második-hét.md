@@ -1,0 +1,1 @@
+## Automatikus build környezet beüzemelése, unit testek, kódlefedettség mérés
